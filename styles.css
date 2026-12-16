@@ -79,7 +79,7 @@ nav, .hero{
     color: #E5E7EB;
 }
 
-#sign_up_button{
+.sign_up_button1{
     background-color: #3882F6;
     color: #F9FAF8;
     border-radius: 7px;
@@ -134,5 +134,31 @@ nav, .hero{
 
 #author{
     text-align: right;
+    font-weight: bold;
+}
+
+.cta-box{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #3882F6 ;
+    color: #E5E7EB;
+    padding: 40px 15px;
+    max-width: 1000px;
+    margin: 80px auto;
+    border-radius: 12px;
+}
+
+.sign_up_button2{
+    background-color: #3882F6;
+    color: #F9FAF8;
+    border-radius: 10px;
+    border: 2px solid white;
+    padding: 8px 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cta-header{
     font-weight: bold;
 }
