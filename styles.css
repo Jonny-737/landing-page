@@ -54,7 +54,6 @@ nav, .hero{
     align-items: center;
     gap: 40px;
     margin-top: 40px;
-    
 }
 
 .div-content{
@@ -161,4 +160,11 @@ nav, .hero{
 
 .cta-header{
     font-weight: bold;
+}
+
+footer{
+    background-color: #1F2937;
+    color: #E5E7EB;
+    text-align: center;
+    padding: 10px;
 }
